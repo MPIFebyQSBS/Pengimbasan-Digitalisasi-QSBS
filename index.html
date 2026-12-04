@@ -511,6 +511,27 @@ select,textarea,input[type=text]{font-size:15px;padding:13px}
   main { width: 100% !important; padding-left: 16px; padding-right: 16px; }
 }
 
+
+/* QSBS LANDSCAPE WIDTH FIX — desktop */
+@media (min-width: 761px){
+  html,body{width:100%;max-width:100%;overflow-x:hidden}
+  main{
+    display:block;
+    width:100%!important;
+    max-width:none!important;
+    margin-left:0!important;
+    margin-right:0!important;
+    padding-left:clamp(24px,3vw,56px)!important;
+    padding-right:clamp(24px,3vw,56px)!important;
+  }
+  main>.page{width:100%;max-width:none}
+  .hero{width:100%!important;max-width:none!important;min-height:clamp(360px,44vw,520px)}
+}
+@media (max-width:760px){
+  main{width:100%!important;max-width:none!important;margin:0!important;padding-left:16px!important;padding-right:16px!important}
+  .hero{width:100%!important}
+}
+
 </style></head><body>
 <header class="top"><div class="brand"><span id="headerLogoStrip" class="header-logo-strip"></span><span id="headerBrandText">✦ PENGIMBASAN DIGITAL</span><small id="headerBrandSub">SMA QURANIC SCIENCE BOARDING SCHOOL</small></div><nav class="nav"><button class="on" data-go="home">Beranda</button><button data-go="materi">Materi</button><button data-go="quiz">Quiz</button><button data-go="praktik">Interaktif</button><button data-go="setting">Setting</button></nav></header>
 <main>
